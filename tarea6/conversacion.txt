@@ -1,0 +1,14 @@
+Enlace a la conversacion LLM Gemini:  https://share.gemini.google/2O1GPSVelXwI
+
+El enfoque que emplea LLM se  basa en Link-Cut Tree el cual mantiene una particion dinamica 
+que se reorganiza en cada consulta mediante Splay Trees. mientras el enfoque que estoy realizando 
+es el de HLD + Segment Tree, usa una particion estatica basada en el tamaño de los 
+subarboles, cada nodo elige de forma fija a su hijo pesado (el de subarbol mas grande).
+
+Respecto al tiempo de ejecucion, Link-Cut Tree gana con O(logN) amortizado frente al O(log^2N) de HLD.
+
+Estos dos algoritmos son distintos en estructura pero nacen de la misma idea, 
+ambos reducen consultas sobre caminos en un arbol a consultas sobre secuencias lineales.
+La diferencia fundamental es si los caminos se eligen estaticamente una sola vez 
+segun el tamaño de los subarboles (HLD) o si se reorganizan dinamicamente en cada 
+operación (LCT).
